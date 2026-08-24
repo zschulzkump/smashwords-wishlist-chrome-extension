@@ -1,0 +1,9 @@
+import "./nwc_components/nwc_tabs/nwc-tab-view.js";
+import "./nwc_components/nwc_tabs/nwc-tab.js";
+import "./nwc_components/nwc_tabs/nwc-tab-panel.js";
+import "./nwc_components/nwc_dropdown/nwc-dropdown-helper.js";
+import "./nwc_components/nwc_dropdown/nwc-dropdown.js";
+import "./nwc_components/nwc_dropdown/nwc-dropdown-menu.js";
+import "./nwc_components/nwc_dropdown/nwc-dropdown-item.js";
+import "./nwc_components/nwc_dropdown/nwc-dropdown-divider.js";
+import "./app_components/bw_book_card.js";
